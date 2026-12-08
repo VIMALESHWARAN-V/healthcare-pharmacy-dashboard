@@ -86,7 +86,8 @@ Contains procurement-related transaction information.
 
 The dashboard provides a consolidated view of pharmacy business performance.
 
-![Pharmacy Analytics Dashboard](https://github.com/user-attachments/assets/bb9abba4-7f1e-491c-9e3e-86aacc778504)
+![Pharmacy Analytics Dashboard](<img width="298" height="169" alt="Pharmacy_Dashboard_Preview png" src="https://github.com/user-attachments/assets/a0ebc4fc-88a8-48b7-bfd7-25cf6cd0ec74" />
+)
 
 ### Key Performance Indicators (KPIs)
 
